@@ -1,9 +1,10 @@
-node_modules/
-dist/
 .env
-.terraform/
+verify.env
+**/.terraform/
 *.tfstate
 *.tfstate.*
-crash.log
-report.json
-junit.xml
+*.tfvars
+*.pem
+*.key
+node_modules/
+monitoring/backup-dashboard*.json
